@@ -1,5 +1,9 @@
 # Simple Weather App
 
+
+https://github.com/user-attachments/assets/7d141cd7-7a80-497d-be6e-d7b52d29e3e7
+
+
 A simple web application that fetches and displays current weather information for a given city using the OpenWeatherMap API.
 
 ## Features
